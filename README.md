@@ -1,7 +1,18 @@
-# Jambo! 🇰🇪 | Hello! 🌍 I'm Briannah 👋🏾
-**Information Systems Graduate | Cloud & Cybersecurity | Data Analytics**
+<h1 align="center">Jambo! 🇰🇪 Hello, World! 🌍</h1>
+<h2 align="center">I'm Briannah 👋🏾</h2>
 
-Turning messy processes into smarter solutions, one line of code at a time.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=650&lines=Kenyan+Roots.+Global+Ambitions.;Curiosity+Is+My+Superpower.;Debugging+My+Way+Through+Life.;Building+Tech+That+Makes+Sense." alt="Typing animation" />
+</p>
+
+<p align="center">
+  <b>Information Systems Graduate | Cloud & Cybersecurity | Data Analytics</b>
+</p>
+
+<p align="center">
+  <i>Welcome to my little corner of the internet, where curiosity meets code and bugs are just unexpected features. 💻</i>
+</p>
+
 
 ## About Me
 
