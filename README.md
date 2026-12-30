@@ -1,5 +1,4 @@
-# Hey there, I'm Briannah! 👋🏾
-
+# Jambo! 🇰🇪 | Hello! 🌍 I'm Briannah 👋🏾
 **Information Systems Graduate | Cloud & Cybersecurity | Data Analytics**
 
 Turning messy processes into smarter solutions, one line of code at a time.
